@@ -21,10 +21,10 @@ void main() async {
   runApp(
     EasyLocalization(
       supportedLocales: const [
-        Locale('vi'), // Tiếng Việt
-        Locale('en'), // Tiếng Anh
+        Locale('vi'), // Việt
+        Locale('en'), // Anh
       ],
-      path: 'assets/langs', // Thư mục chứa file ngôn ngữ
+      path: 'assets/langs', // file ngôn ngữ
       fallbackLocale: const Locale('vi'), // Ngôn ngữ mặc định
       child: const AudioBookApp(),
     ),
